@@ -64,13 +64,10 @@
   .bar__mark, .bar__tel { text-shadow: 0 1px 8px rgb(2 6 4 / .6); }
   @media (max-width: 700px) {
     .bar__tel { display: none; }
-    .bar .v-btn { padding: 0 .8em; min-height: 42px; font-size: .85rem; }
-    .bar .msgs { flex-wrap: nowrap; }
+    .bar .v-btn { padding: 0 1em; min-height: 44px; font-size: .9rem; }
     .bar__right { gap: var(--v-2); }
-    .bar__mark { font-size: 1.05rem; }
+    .bar__mark { font-size: 1.15rem; }
   }
-  @media (max-width: 480px) { .bar { padding: var(--v-2) 12px; } .bar .v-btn { padding: 0 .62em; font-size: .8rem; min-height: 40px; } .bar__mark { font-size: 1rem; } }
-  @media (max-width: 340px) { .bar__mark { font-size: 0; gap: 0; } .bar__mark i { width: .6rem; height: .9rem; } }
   @media (max-width: 860px) { .bar.is-scrolled { background: rgb(15 26 20 / .94); } }
 
   /* ---- hero (вариант Б): шторка «одна банка → вся линейка» ------------------- */
@@ -324,7 +321,7 @@
     <a class="bar__mark" href="#top"><i aria-hidden="true"></i>ВитаФорма</a>
     <nav class="bar__right" aria-label="Быстрые ссылки">
       <a class="bar__tel" href="tel:+78435550127">+7 (843) 555-01-27</a>
-      <span class="msgs"><a class="v-btn" href="https://wa.me/78435550127" rel="noopener">WhatsApp</a><a class="v-btn v-btn--ghost" href="https://t.me/vitaforma_kazan" rel="noopener">Telegram</a></span>
+      <a class="v-btn" href="https://wa.me/78435550127" rel="noopener">Заказать</a>
     </nav>
   </header>
 
@@ -579,7 +576,7 @@
             <h2 class="v-display v-display--lg">Назовите товар и час</h2>
             <p class="v-lede">Ответим составом, ценой и временем доставки. Фото заказа и полная сумма придут в тот же чат перед выездом курьера.</p>
             <div class="close__cta">
-              <span class="msgs" data-v-magnet="0.22" data-v-rise="0"><a class="v-btn" href="https://wa.me/78435550127" rel="noopener">WhatsApp</a><a class="v-btn v-btn--ghost" href="https://t.me/vitaforma_kazan" rel="noopener">Telegram</a></span>
+              <a class="v-btn" href="https://wa.me/78435550127" rel="noopener" data-v-magnet="0.22" data-v-rise="0">Заказать</a>
               <a class="close__tel" href="tel:+78435550127">+7 (843) 555-01-27</a>
             </div>
             <p class="close__hint">Не знаете, что выбрать – напишите, для кого и какая цель, предложим два-три варианта с составом и ценой. Не любите писать – звоните.</p>
